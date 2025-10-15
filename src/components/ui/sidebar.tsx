@@ -14,9 +14,10 @@ import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@/comp
 
 const SIDEBAR_COOKIE_NAME = "sidebar:state";
 const SIDEBAR_COOKIE_MAX_AGE = 60 * 60 * 24 * 7;
-const SIDEBAR_WIDTH = "16rem";
-const SIDEBAR_WIDTH_MOBILE = "18rem";
-const SIDEBAR_WIDTH_ICON = "3rem";
+// Using clamp for a fluid width: min, preferred, max.
+const SIDEBAR_WIDTH = "clamp(15rem, 16vw, 18rem)"; // Fluido entre 240px y 288px
+const SIDEBAR_WIDTH_MOBILE = "clamp(16rem, 80vw, 18rem)"; // Ocupa más en móvil, pero sin exceder.
+const SIDEBAR_WIDTH_ICON = "3.5rem"; // Un poco más de espacio para los íconos
 const SIDEBAR_KEYBOARD_SHORTCUT = "b";
 
 type SidebarContext = {
@@ -156,7 +157,7 @@ const Sidebar = React.forwardRef<
         <SheetContent
           data-sidebar="sidebar"
           data-mobile="true"
-          className="w-[--sidebar-width] bg-sidebar p-0 text-sidebar-foreground [&>button]:hidden"
+          className="w-[--sidebar-width] !bg-sidebar p-0 text-sidebar-foreground [&>button]:text-sidebar-foreground [&>button]:hover:text-sidebar-accent-foreground"
           style={
             {
               "--sidebar-width": SIDEBAR_WIDTH_MOBILE,

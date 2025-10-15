@@ -45,7 +45,7 @@ const Auth = () => {
             <GraduationCap className="w-8 h-8 text-primary-foreground" />
           </div>
           <h1 className="text-3xl font-bold bg-gradient-to-r from-primary via-secondary to-accent bg-clip-text text-transparent mb-2">
-            Sistema de Gestión
+            Sistema de Gestión FUP
           </h1>
           <p className="text-muted-foreground">
             {isRecoveryMode ? 'Recuperar contraseña' : 'Inicia sesión para continuar'}
@@ -101,9 +101,14 @@ const Auth = () => {
         </div>
 
         <div className="mt-8 p-4 rounded-lg bg-muted border-2 border-border">
-          <p className="text-xs text-muted-foreground mb-2 font-semibold">Credenciales de prueba:</p>
-          <p className="text-xs font-mono text-foreground">admin@example.com / admin123</p>
+          <p className="text-xs text-muted-foreground mb-2 font-semibold">admin de prueba:</p>
+          <p className="text-xs font-mono text-foreground">admin@admin.com / admin123</p>
         </div>
+
+        {/* <div className="mt-8 p-4 rounded-lg bg-muted border-2 border-border">
+          <p className="text-xs text-muted-foreground mb-2 font-semibold">Usuario Demo:</p>
+          <p className="text-xs font-mono text-foreground">user@user.com / user123</p>
+        </div> */}
       </Card>
     </div>
   );

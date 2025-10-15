@@ -26,8 +26,8 @@ const initializeUsers = () => {
   const users = localStorage.getItem(USERS_KEY);
   if (!users) {
     const defaultUsers = [
-      { email: 'admin@example.com', password: 'admin123', name: 'Administrador' },
-      { email: 'user@example.com', password: 'user123', name: 'Usuario Demo' }
+      { email: 'admin@admin.com', password: 'admin123', name: 'Administrador' },
+      { email: 'user@user.com', password: 'user123', name: 'Usuario Demo' }
     ];
     localStorage.setItem(USERS_KEY, JSON.stringify(defaultUsers));
   }
